@@ -1,0 +1,10 @@
+services:
+  users-anomaly:
+    image: users-anomaly
+    build: .
+    volumes:
+      - ./data:/app/data
+      - ./outputs:/app/outputs
+      - ./app/config.yaml:/app/app/config.yaml
+    ports:
+      - "8501:8501"
